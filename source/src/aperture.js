@@ -24,7 +24,7 @@ export async function load(tasks){
   // wide screens show the full lockup, phones stack it
   const lay=()=>{const s=base;return W<700?{s,ox:W/2,oy:H/2-50}:{s,ox:W/2-280*s+MID[0]*s,oy:H/2}}
   const place=()=>{const{s,ox,oy}=lay();const k=W<700?.62:1,w=365*s*k;word.style.width=w+'px'
-    word.style.left=(W<700?W/2-w/2:ox+(195-MID[0])*s)+'px';word.style.top=(W<700?oy+112*s:oy+(20-MID[1])*s)+'px'}
+    word.style.left=(W<700?W/2-w/2:ox+(195-MID[0])*s)+'px';word.style.top=(W<700?oy+106*s:oy+(8-MID[1])*s)+'px'}
   place()
   const draw=()=>{clear();const{s,ox,oy}=lay()
     if(phase===0){f.forEach((q,i)=>{if(q.k<=0)return;const P=FACETS[i],mx=P.reduce((a,p)=>a+p[0],0)/P.length-MID[0],my=P.reduce((a,p)=>a+p[1],0)/P.length-MID[1],e=1-q.k
